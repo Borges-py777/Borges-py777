@@ -20,14 +20,14 @@ Meu foco é utilizar tecnologia para resolver problemas reais, automatizar proce
 
 ## 🚀 Projetos e automações
 
-- 📧 Automação de envio de relatórios por e-mail
-- 📊 Dashboards interativos com Streamlit
-- 📂 Tratamento e organização de arquivos Excel/TXT
-- 📈 Indicadores operacionais e métricas de acompanhamento
-- 🗂️ Controle de históricos utilizando JSON
-- 🌐 Relatórios operacionais em HTML
-- ⚙️ Automatização de rotinas relacionadas ao fechamento de ponto
-- 📋 Acompanhamento de respostas e ajustes de filiais
+- Desenvolvimento de automações em Python para rotinas operacionais
+- Criação de dashboards interativos com Streamlit
+- Processamento e organização de arquivos Excel e TXT
+- Geração de indicadores e métricas operacionais
+- Controle de históricos e registros utilizando JSON
+- Desenvolvimento de relatórios operacionais em HTML
+- Automatização de processos relacionados ao fechamento de ponto
+- Monitoramento de respostas e ajustes de filiais
 
 ---
 
