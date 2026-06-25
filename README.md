@@ -53,7 +53,10 @@ Meu foco é utilizar tecnologia para resolver problemas reais, automatizar proce
 
 ### Tecnologias que utilizo
 - Python
+- SQL
 - Streamlit
+- Plotly
+- Pandas
 - VS Code
 - HTML básico
 - CSS básico
@@ -93,6 +96,9 @@ Automação para leitura, tratamento e organização de arquivos Excel e TXT uti
 
 ### 🌐 Relatórios HTML
 Criação de relatórios visuais e organizados para acompanhamento gerencial e operacional.
+
+### 📦 Automação de Premiação de Entregadores
+Automação em Python para preenchimento e cálculo de premiação mensal de entregadores, com leitura de relatório TOTVS(Excel e PDF), espelhos de ponto e atualização automática de planilha por filial e região.
 
 ---
 
