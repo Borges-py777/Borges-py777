@@ -2,6 +2,22 @@
   <img src="banner-gojo.svg" width="100%" alt="Hi, I'm Lucas - Dev in the making">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/Polars-0075FF?style=for-the-badge&amp;logo=polars&amp;logoColor=white" alt="Polars">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Supabase-1C1C1C?style=for-the-badge&amp;logo=supabase&amp;logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/Oracle-C74634?style=for-the-badge" alt="Oracle">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/TOTVS_Protheus-5A35C8?style=for-the-badge" alt="TOTVS Protheus">
+</p>
+
 # 👋 Olá, eu sou Lucas Borges
 
 💼 Analista de Departamento Pessoal PL | Transição para Desenvolvimento/TI  
@@ -73,6 +89,15 @@ Projeto atual dentro de uma iniciativa de Controlling/Supply Chain para reduçã
 **Automação & Integração:** pdfplumber · openpyxl · SMTP · PyInstaller · NSSM  
 **ERP & Sistemas Corporativos:** TOTVS Protheus (SIGAPONTO/SIGAGPE) · Oracle · eSocial  
 **Ferramentas:** VS Code · Git/GitHub · Adobe Photoshop · Adobe After Effects
+
+---
+
+## 📈 Estatísticas do GitHub
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Borges-py777&amp;theme=tokyonight" alt="Estatísticas do GitHub">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Borges-py777&amp;theme=tokyonight" alt="Linguagem mais usada nos commits">
+</p>
 
 ---
 
