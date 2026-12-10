@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner-gojo.svg" width="100%" alt="Hi, I'm Lucas - Dev in the making">
+</p>
+
 # 👋 Olá, eu sou Lucas Borges
 
 💼 Analista de Departamento Pessoal PL | Transição para Desenvolvimento/TI  
