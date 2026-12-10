@@ -18,8 +18,6 @@
   <img src="https://img.shields.io/badge/TOTVS_Protheus-5A35C8?style=for-the-badge" alt="TOTVS Protheus">
 </p>
 
-# 👋 Olá, eu sou Lucas Borges
-
 💼 Analista de Departamento Pessoal PL | Transição para Desenvolvimento/TI  
 💻 Construindo automações, dashboards e ferramentas internas com Python  
 🚀 Unindo expertise em ERP corporativo (TOTVS Protheus) com engenharia de software  
