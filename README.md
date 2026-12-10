@@ -33,6 +33,7 @@ Meu diferencial é unir conhecimento de **DP/RH e ERP** (TOTVS Protheus, eSocial
 <img src="https://img.shields.io/badge/SMTP-1E5AA8?style=for-the-badge" alt="SMTP">
 <img src="https://img.shields.io/badge/PyInstaller-1E5AA8?style=for-the-badge" alt="PyInstaller">
 <img src="https://img.shields.io/badge/NSSM-1E5AA8?style=for-the-badge" alt="NSSM">
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&amp;logo=n8n&amp;logoColor=white" alt="n8n">
 
 **ERP e ferramentas**<br>
 <img src="https://img.shields.io/badge/TOTVS%20Protheus-1E5AA8?style=for-the-badge" alt="TOTVS Protheus">
