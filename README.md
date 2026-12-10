@@ -130,7 +130,7 @@ Estou em transição ativa de Departamento Pessoal para uma posição de Desenvo
 # 🌐 Redes Sociais
 
 <p align="left">
-  <a href="https://github.com/SEUUSUARIO">
+  <a href="https://github.com/Borges-py777">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" />
   </a>
   <a href="https://www.linkedin.com/in/lucas-borges-8433372b5">
